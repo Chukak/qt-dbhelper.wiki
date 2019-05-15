@@ -22,12 +22,12 @@ else
         qDebug() << "SUCCESS!";
 ```
 ## Methods
-`prepare` - prepare the query.
-`exec` - execute the query.
-`error` - last error of query.
-`pureQuery` - return QSqlQuery by reference (non-const).
-`textQuery` - return query text.
-`good` - true if all ok, otherwise false.
+* `prepare` - prepare the query.
+* `exec` - execute the query.
+* `error` - last error of query.
+* `pureQuery` - return QSqlQuery by reference (non-const).
+* `textQuery` - return query text.
+* `good` - true if all ok, otherwise false.
 
 ## Examples 
 **NOTE**: `SQL::getDatabase()` - your QSqlDatabase!
