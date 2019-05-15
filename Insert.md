@@ -27,7 +27,7 @@ else
 `error` - last error of query.
 `pureQuery` - return QSqlQuery by reference (non-const).
 `textQuery` - return query text.
-`good` - true if all ok, other false.
+`good` - true if all ok, otherwise false.
 
 ## Examples 
 **NOTE**: `SQL::getDatabase()` - your QSqlDatabase!
