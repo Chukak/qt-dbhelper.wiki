@@ -39,6 +39,9 @@ if (!s.good())
 ```
 
 ## Methods
+* `addWhere` - add where statement to final query.
+* `limit` - returning number of rows
+* `orderBy` - order result by columns.
 * `next` - set iterator to next returning value.
 * `value` - get value at number, similar the `QSqlQuery::value` method.
 * `size` - number of returning values.
